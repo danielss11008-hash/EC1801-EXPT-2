@@ -136,7 +136,7 @@ The basic logic gates — AND, OR, and NOT — were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## OUTPUT
-<!-- Paste your DVE waveform screenshot here -->
+![DVE Output Waveform](output_waveform.png)
 
 ## Viva-Voce Questions
 1. What is a logic gate?
